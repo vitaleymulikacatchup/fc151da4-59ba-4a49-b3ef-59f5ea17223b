@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import HeroBillboard from '@/components/sections/hero/HeroBillboard';
@@ -10,9 +10,9 @@ import PricingCardTwo from '@/components/sections/pricing/PricingCardTwo';
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import { ThemeProvider } from "@/providers/ThemeProvider";
-import { Bed, Building, Calendar, Crown, Gift, Heart, Home, Sparkles, Star, Trees } from "lucide-react";
+import { Bed, Building, Calendar, Crown, Gift, Heart, Sparkles, Star, Trees } from "lucide-react";
 
-export default function Home() {
+export default function Page() {
   return (
     <ThemeProvider
       defaultButtonVariant="slide-background"
@@ -92,7 +92,7 @@ export default function Home() {
             {
               title: "Deluxe Suite",
               description: "Spacious elegance with separate living area and marble bathroom",
-              icon: Home
+              icon: Trees
             },
             {
               title: "Garden View Room",
